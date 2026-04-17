@@ -1,0 +1,7 @@
+
+import requests
+
+respuesta = requests.get("https://api.exchangerate-api.com/v4/latest/USD")
+datos = respuesta.json()
+
+print(datos["rates"]["GTQ"])
